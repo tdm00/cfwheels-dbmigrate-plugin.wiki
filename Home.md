@@ -4,5 +4,9 @@ This wiki will try to provide instructions and answers for you to get up and run
 
 The following is the table of contents for this wiki:
 
-* [Installation](Installation.md)
-* [Tutorial](Tutorial.md)
+* [Installation](wiki/installation.md)
+* [Tutorial](wiki/tutorial.md)
+
+## Functions list
+
+* [addRecord()](wiki/addrecord)
