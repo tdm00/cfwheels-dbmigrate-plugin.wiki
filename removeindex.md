@@ -1,16 +1,18 @@
-# addRecord()
+# removeIndex()
 
 ## Description
-Generates SQL syntax to add a new record to an existing database table
 
 ## Function Syntax
-addRecord(table[[,columnName=columnValue]]);
 
 ## Parameters
-|| Parameter || Type || Required || Default || Description
-| table | string | Yes | | Name of an existing table to add a new record to |
-| columns | string | Yes | | List of columns and values to insert |
+<table>
+    <tr>
+      <td>Parameter</td>
+      <td>Type</td>
+      <td>Required</td>
+      <td>Default</td>
+      <td>Description</td>
+    </tr>
+</table>
 
 ## Examples
-    addRecord(table='members',id=1,username='admin',password='#Hash("admin")#');
-
