@@ -13,7 +13,7 @@ The following is the table of contents for this wiki:
   * [createTable()](wiki/createtable)
   * [changeTable()](wiki/changetable)
   * [renameTable()](wiki/renametable)
-  * [removeTable()](wiki/removetable)
+  * [removeTable()](wiki/droptable)
 
 * Column Operations
   * [createColumn()](wiki/addcolumn)
@@ -22,8 +22,8 @@ The following is the table of contents for this wiki:
   * [removeColumn()](wiki/removecolumn)
 
 * Index Operations
-** [createIndex()](wiki/createindex)
-** [removeIndex()](wiki/removeindex)
+  [createIndex()](wiki/createindex)
+  [removeIndex()](wiki/removeindex)
 
 * Record Operations
   * [addRecord()](wiki/addrecord)
