@@ -9,16 +9,23 @@ The following is the table of contents for this wiki:
 
 ## Functions list
 
-* [createTable()](wiki/createtable)
-* [changeTable()](wiki/changetable)
-* [renameTable()](wiki/renametable)
-* [removeTable()](wiki/removetable)
-* [createColumn()](wiki/createcolumn)
-* [changeColumn()](wiki/changecolumn)
-* [renameColumn()](wiki/renamecolumn)
-* [removeColumn()](wiki/removecolumn)
-* [createIndex()](wiki/createindex)
-* [removeIndex()](wiki/removeindex)
-* [addRecord()](wiki/addrecord)
-* [updateRecord()](wiki/updaterecord)
-* [removeRecord()](wiki/removerecord)
+* Table Operations
+  * [createTable()](wiki/createtable)
+  * [changeTable()](wiki/changetable)
+  * [renameTable()](wiki/renametable)
+  * [removeTable()](wiki/removetable)
+
+* Column Operations
+  * [createColumn()](wiki/addcolumn)
+  * [changeColumn()](wiki/changecolumn)
+  * [renameColumn()](wiki/renamecolumn)
+  * [removeColumn()](wiki/removecolumn)
+
+* Index Operations
+** [createIndex()](wiki/createindex)
+** [removeIndex()](wiki/removeindex)
+
+* Record Operations
+  * [addRecord()](wiki/addrecord)
+  * [updateRecord()](wiki/updaterecord)
+  * [removeRecord()](wiki/removerecord)
