@@ -22,8 +22,8 @@ The following is the table of contents for this wiki:
   * [removeColumn()](wiki/removecolumn)
 
 * Index Operations
-  [createIndex()](wiki/createindex)
-  [removeIndex()](wiki/removeindex)
+  * [createIndex()](wiki/addindex)
+  * [removeIndex()](wiki/removeindex)
 
 * Record Operations
   * [addRecord()](wiki/addrecord)
