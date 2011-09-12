@@ -4,11 +4,7 @@
 Generates SQL syntax to add a new record to an existing database table
 
 ## Function Syntax
-addRecord(table[[,columnName=columnValue\]\]\);
-
-
-
-
+    addRecord(table[[,columnName=columnValue\]\]\);
 
 ## Parameters
 <table>
@@ -31,7 +27,7 @@ addRecord(table[[,columnName=columnValue\]\]\);
       <td>string</td>
       <td>Yes</td>
       <td></td>
-      <td>List of cloumns and values to insert</td>
+      <td>List of columns and values to insert</td>
     </tr>
 </table>
 
