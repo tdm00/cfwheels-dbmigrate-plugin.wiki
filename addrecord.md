@@ -5,6 +5,16 @@ Generates SQL syntax to add a new record to an existing database table
 
 ## Function Syntax
 addRecord(table[\[,columnName=columnValue]\]\);
+addRecord\(table[[,columnName=columnValue]]);
+
+addRecord(table\[[,columnName=columnValue]]\);
+
+addRecord(table[[,columnName=columnValue]\]\);
+addRecord(table[[,columnName=columnValue\]\]\);
+
+
+
+
 
 ## Parameters
 <table>
