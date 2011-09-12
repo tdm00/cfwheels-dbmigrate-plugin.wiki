@@ -1,16 +1,36 @@
-# addRecord()
+# renameTable()
 
 ## Description
-Generates SQL syntax to add a new record to an existing database table
+Generates SQL syntax to rename an existing database table
 
 ## Function Syntax
-addRecord(table[[,columnName=columnValue]]);
+renameTable(oldName,newName);
 
 ## Parameters
-|| Parameter || Type || Required || Default || Description
-| table | string | Yes | | Name of an existing table to add a new record to |
-| columns | string | Yes | | List of columns and values to insert |
+<table>
+  <tr>
+    <td>Parameter</td>
+    <td>Type</td>
+    <td>Required</td>
+    <td>Default</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>oldName</td>
+    <td>string</td>
+    <td>Yes</td>
+    <td></td>
+    <td>current table name</td>
+  </tr>
+  <tr>
+    <td>newName</td>
+    <td>string</td>
+    <td>Yes</td>
+    <td></td>
+    <td>new table name</td>
+  </tr>
+</table>
 
 ## Examples
-    addRecord(table='members',id=1,username='admin',password='#Hash("admin")#');
+    renameTable(oldName='members',newName='users');
 
