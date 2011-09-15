@@ -5,7 +5,12 @@ This wiki will try to provide instructions and answers for you to get up and run
 The following is the table of contents for this wiki:
 
 * [Installation](wiki/installation.md)
+* [Supported Databases](wiki/supporteddatabases.md)
+
+## Tutorials
 * [Tutorial](wiki/tutorial.md)
+* [Creating indexes on table columns](wiki/creatingindexesontablecolumns.md)
+
 
 ## Functions list
 
