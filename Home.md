@@ -1,4 +1,4 @@
-# dbmigrations plugin
+# dbmigrate plugin
 
 This wiki will try to provide instructions and answers for you to get up and running with the dbmigrations plugin for the ColdFusion on Wheels (CFWheels) framework as quickly as possible.
 
