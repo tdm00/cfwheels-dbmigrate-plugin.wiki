@@ -1,45 +1,45 @@
 # Reference
-* Getting Started with DBMigrate
-* Why Use Migrations?
-* Supported Databases
-* Version History
+* [Getting Started with DBMigrate](gettingstarted)
+* [Why Use Migrations?](whyusemigrations)
+* [Supported Databases](supporteddatabases)
+* [Version History](https://raw.github.com/talltroym/cfwheels-dbmigrate-plugin/master/CHANGELOG.md)
 
 # Tutorial
-* Creating a table
-* Modifying an existing table
-* References
-* Creating indexes
+* [Creating a table](tutorialcreate)
+* [Modifying an existing table](tutorialmodify)
+* [References](tutorialreferences)
+* [Creating indexes](tutorialindexes)
 
 # API
 ## Migrations
-* Introduction
-* createTable
-* changeTable
-* renameTable
-* dropTable
-* addColumn
-* changeColumn
-* renameColumn
-* removeColumn
-* dropReference
-* dropForeignKey
-* addIndex
-* removeIndex
-* execute
-* announce
-* addRecord
-* updateRecord
-* removeRecord
+* [Introduction](apimigrations)
+* [createTable](apimigrationcreatetable)
+* [changeTable](apimigrationchangetable)
+* [renameTable](apimigrationrenametable)
+* [dropTable](apimigrationdroptable)
+* [addColumn](apimigrationaddcolumn)
+* [changeColumn](apimigrationchangecolumn)
+* [renameColumn](apimigrationrenamecolumn)
+* [removeColumn](apimigrationremovecolumn)
+* [dropReference](apimigrationdropreference)
+* [dropForeignKey](apimigrationdropforeignkey)
+* [addIndex](apimigrationaddindex)
+* [removeIndex](apimigrationremoveindex)
+* [execute](apimigrationexecute)
+* [announce](apimigrationannounce)
+* [addRecord](apimigrationaddrecord)
+* [updateRecord](apimigrationupdaterecord)
+* [removeRecord](apimigrationremoverecord)
 
 ## Table Definitions
-* Introduction
-* column
-* binary
-* boolean
-* date
-* datetime
-* decimal
-* float
+* [Introduction](apitabledefinitions)
+* [column](apitabledefinitioncolumn)
+* [binary](apitabledefinitionbinary)
+* [boolean](apitabledefinitionboolean)
+* [date](apitabledefinitiondate)
+* [datetime](apitabledefinitiondatetime)
+* [decimal](apitabledefinitiondecimal)
+* [float](apitabledefinitionfloat)
 * [integer](apitabledefinitioninteger)
 * [string](apitabledefinitionstring)
 * [text](apitabledefinitiontext)
