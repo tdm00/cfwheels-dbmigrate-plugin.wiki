@@ -10,6 +10,7 @@ The following is the table of contents for this wiki:
 ## Tutorials
 * [Tutorial](wiki/tutorial)
 * [Creating indexes on table columns](wiki/creatingindexesontablecolumns)
+* [Tutorial References](wiki/tutorialreferences)
 
 
 ## Functions list
