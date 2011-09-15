@@ -6,10 +6,14 @@ The following is the table of contents for this wiki:
 
 * [Installation](wiki/installation)
 * [Supported Databases](wiki/supporteddatabases)
+* [Getting Started](wiki/gettingstarted)
 
 ## Tutorials
 * [Tutorial](wiki/tutorial)
+* [Creating a table](wiki/tutorialcreate)
+* [Creating references between tables](wiki/tutorialreferences)
 * [Creating indexes on table columns](wiki/creatingindexesontablecolumns)
+* [Modifying an existing table](wiki/tutorialmodify)
 * [Tutorial References](wiki/tutorialreferences)
 
 
