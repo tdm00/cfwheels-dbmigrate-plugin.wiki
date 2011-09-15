@@ -7,6 +7,7 @@ The following is the table of contents for this wiki:
 * [Installation](wiki/installation)
 * [Supported Databases](wiki/supporteddatabases)
 * [Getting Started](wiki/gettingstarted)
+* [Table of Contents](wiki/tableofcontents)
 
 ## Tutorials
 * [Tutorial](wiki/tutorial)
