@@ -1,10 +1,12 @@
 # changeColumn()
 
 ## Description
-Generates SQL syntax to change an existing column within an existing table
+Change a column definition for an existing column in a table.
 
 ## Function Syntax
+```coldfusion
 changeColumn(table,columnName,columnType[,referenceName,default,null,limit,precision,scale,addColumns]);
+```
 
 ## Parameters
 <table>
@@ -88,5 +90,7 @@ changeColumn(table,columnName,columnType[,referenceName,default,null,limit,preci
 </table>
 
 ## Examples
-    changeColumn(table='members',columnType='string',columnName='status',limit=50);
+```coldfusion
+changeColumn(table='members',columnType='string',columnName='status',limit=50);
+```
 
