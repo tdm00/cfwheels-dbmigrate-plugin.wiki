@@ -21,22 +21,26 @@ The following is the table of contents for this wiki:
 ## Functions list
 
 * Table Operations
-  * [createTable()](wiki/createtable)
-  * [changeTable()](wiki/changetable)
-  * [renameTable()](wiki/renametable)
-  * [removeTable()](wiki/droptable)
+  * [createTable()](wiki/apimigrationcreatetable)
+  * [changeTable()](wiki/apimigrationchangetable)
+  * [renameTable()](wiki/apimigrationrenametable)
+  * [removeTable()](wiki/apimigrationdroptable)
 
 * Column Operations
-  * [createColumn()](wiki/addcolumn)
-  * [changeColumn()](wiki/changecolumn)
-  * [renameColumn()](wiki/renamecolumn)
-  * [removeColumn()](wiki/removecolumn)
+  * [createColumn()](wiki/apimigrationaddcolumn)
+  * [changeColumn()](wiki/apimigrationchangecolumn)
+  * [renameColumn()](wiki/apimigrationrenamecolumn)
+  * [removeColumn()](wiki/apimigrationremovecolumn)
 
 * Index Operations
-  * [createIndex()](wiki/addindex)
-  * [removeIndex()](wiki/removeindex)
+  * [createIndex()](wiki/apimigrationaddindex)
+  * [removeIndex()](wiki/apimigrationremoveindex)
 
 * Record Operations
-  * [addRecord()](wiki/addrecord)
-  * [updateRecord()](wiki/updaterecord)
-  * [removeRecord()](wiki/removerecord)
+  * [addRecord()](wiki/apimigrationaddrecord)
+  * [updateRecord()](wiki/apimigrationupdaterecord)
+  * [removeRecord()](wiki/apimigrationremoverecord)
+
+* Miscellaneous Operations
+  * [announce()](wiki/apimigrationannounce)
+  * [execute()](wiki/apimigrationexecute)
