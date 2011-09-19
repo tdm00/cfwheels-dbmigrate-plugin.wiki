@@ -38,7 +38,6 @@ removeRecord(table[,where]);
 ### Removing a record using a primary key or integer value
 ```coldfusion
 removeRecord(table='members',where='id=1');
-removeRecord(table="sampletypes",where="name='Bone Core'");
 ```
 
 ### Removing a record using a string value
