@@ -4,7 +4,7 @@ DBMigrate aims to support each of the following databases that CFWheels also sup
 
 * MySQL
 * Microsoft SQL Server
-* Oracle
+* [Oracle](oracle)
 * PostgreSQL
 
 Support for the SQLite database engine was dropped from CFWheels, so that will not be supported by DBMigrate.
