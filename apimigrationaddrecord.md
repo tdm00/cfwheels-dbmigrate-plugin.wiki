@@ -1,12 +1,17 @@
 # addRecord()
 
 ## Description
+
 Generates SQL syntax to add a new record to an existing database table
 
 ## Function Syntax
+
+```coldfusion
 addRecord(table[[,columnName=columnValue\]\]\);
+```
 
 ## Parameters
+
 <table>
     <tr>
       <td>Parameter</td>
@@ -32,5 +37,7 @@ addRecord(table[[,columnName=columnValue\]\]\);
 </table>
 
 ## Examples
-    addRecord(table='members',id=1,username='admin',password='#Hash("admin")#');
 
+```coldfusion
+addRecord(table='members',id=1,username='admin',password='#Hash("admin")#');
+```
