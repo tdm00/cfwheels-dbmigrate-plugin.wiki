@@ -1,10 +1,12 @@
 # renameTable()
 
 ## Description
-Generates SQL syntax to rename an existing database table
+Renames an existing table in the database.
 
 ## Function Syntax
+```coldfusion
 renameTable(oldName,newName);
+```
 
 ## Parameters
 <table>
@@ -32,5 +34,7 @@ renameTable(oldName,newName);
 </table>
 
 ## Examples
-    renameTable(oldName='members',newName='users');
+```coldfusion
+renameTable(oldName='members',newName='users');
+```
 

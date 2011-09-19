@@ -1,15 +1,30 @@
-# Migration :: execute function
+# execute()
 
 ## Usage
 Executes a raw sql query, generally used for database specific features.
 
+## Function Syntax
 ```coldfusion
 execute(sql);
 ```
 
 ## Parameters
-Parameter	Required	Default	Description
-sql	Yes		SQL Query statement
+<table>
+  <tr>
+    <td>Parameter</td>
+    <td>Type</td>
+    <td>Required</td>
+    <td>Default</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>sql</td>
+    <td>string</td>
+    <td>Yes</td>
+    <td></td>
+    <td>SQL statement to execute</td>
+  </tr>
+</table>
 
 ## Example
 ```coldfusion

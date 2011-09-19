@@ -1,16 +1,37 @@
-# Migration :: dropReference function
+# dropReference()
 
 ## Usage
 Drop a foreign key constraint from the database, using the reference name that was used to create it.
 
+## Function Syntax
 ```coldfusion
 dropReference(table,referenceName);
 ```
 
 ## Parameters
-Parameter	Required	Default	Description
-table	Yes		existing table name
-referenceName	Yes		name of reference that was used to create the foreign key contraint
+<table>
+    <tr>
+      <td>Parameter</td>
+      <td>Type</td>
+      <td>Required</td>
+      <td>Default</td>
+      <td>Description</td>
+    </tr>
+    <tr>
+      <td>table</td>
+      <td>string</td>
+      <td>Yes</td>
+      <td></td>
+      <td>Name of an existing table</td>
+    </tr>
+    <tr>
+      <td>referenceName</td>
+      <td>string</td>
+      <td>Yes</td>
+      <td></td>
+      <td>name of reference that was used to create the foreign key constraint</td>
+    </tr>
+</table>
 
 ## Examples
 ```coldfusion

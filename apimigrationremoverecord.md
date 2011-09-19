@@ -1,10 +1,9 @@
-# removeRecord() function
+# removeRecord() 
 
 ## Usage
 Removes one or more records from a table.
 
 ## Function Syntax
-
 ```coldfusion
 removeRecord(table[,where]);
 ```
@@ -36,13 +35,8 @@ removeRecord(table[,where]);
 
 
 ## Examples
-
-### Removing a record using a primary key or integer value
 ```coldfusion
 removeRecord(table='members',where='id=1');
-```
 
-### Removing a record using a string value
-```coldfusion
 removeRecord(table="members",where="lastname='smith' AND firstname='john'");
 ```

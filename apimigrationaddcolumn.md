@@ -1,11 +1,9 @@
 # addColumn()
 
 ## Description
-
 Adds a column to an existing table.
 
 ## Function Syntax
-
 ```coldfusion
 addColumn(table,columnType[,columnName,referenceName,default,null,limit,precision,scale]);
 ```
@@ -85,7 +83,6 @@ addColumn(table,columnType[,columnName,referenceName,default,null,limit,precisio
 </table>
 
 ## Examples
-
 ```coldfusion
 addColumn(table='members',columnType='string',columnName='status',limit=25);
 

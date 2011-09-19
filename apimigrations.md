@@ -41,20 +41,25 @@ Here are the functions available to you to modify your database:
 * [changeTable](apimigrationchangetable)
 * [renameTable](apimigrationrenametable)
 * [dropTable](apimigrationdroptable)
+
 ### Column functions
 * [addColumn](apimigrationaddcolumn)
 * [changeColumn](apimigrationchangecolumn)
 * [renameColumn](apimigrationrenamecolumn)
 * [removeColumn](apimigrationremovecolumn)
+
 ### Foreign key functions
 * [dropReference](apimigrationdropreference)
 * [dropForeignKey](apimigrationdropforeignkey)
+
 ### Index functions
 * [addIndex](apimigrationaddindex)
 * [removeIndex](apimigrationremoveindex)
+
 ### Miscellaneous functions
 * [execute](apimigrationexecute)
 * [announce](apimigrationannounce)
+
 ### Record functions
 Note these may be removed later on in favor of direct access to CFWheels models or a Fixtures plugin.
 

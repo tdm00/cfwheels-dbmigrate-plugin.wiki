@@ -1,4 +1,4 @@
-# announce( function))
+# announce()
 
 # Usage
 Output a comment when the migration is executed.

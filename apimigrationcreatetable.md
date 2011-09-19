@@ -1,10 +1,9 @@
-# Migration :: createTable function
+# createTable()
 
 ## Usage
 Creates a table definition object
 
 ## Function Syntax
-
 ```coldfusion
 t = createTable(name[,force,id,primaryKey]);
 ```
@@ -50,11 +49,9 @@ t = createTable(name[,force,id,primaryKey]);
 
 
 ## Notes
-
-Note that the table will not be created in the database until you call the create function on the table definition object.
+Note that the table will not be created in the database until you call the [create](apitabledefinitioncreate) function on the table definition object.
 
 ## Examples
-
 ```coldfusion
 // basic create table
 t = createTable('members');

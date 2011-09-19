@@ -1,11 +1,9 @@
 # renameColumn()
 
 ## Usage
-
 Renames an existing column in a table
 
 ## Function Syntax
-
 ```coldfusion
 renameColumn(table,columnName,newColumnName);
 ```
@@ -43,7 +41,6 @@ renameColumn(table,columnName,newColumnName);
 </table>
 
 ## Examples
-
 ```coldfusion
 renameColumn(table='members',columnName='status',newColumnName='memberStatus');
 ```

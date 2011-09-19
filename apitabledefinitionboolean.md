@@ -1,13 +1,42 @@
-# Table Definitions :: boolean function
+# boolean()
 
 ## Usage
 Adds a boolean column definition to the table definition object
 
+## Function Syntax
 ```coldfusion
 t.boolean(columnNames[,default,null]);
 ```
 ## Parameters
-Parameter	Required	Default	Description
-columnNames	Yes		one or more column names, camelCase recommended, comma delimited
-default	No		default value for column
-null	No		boolean, whether nulls are allowed
+<table>
+    <tr>
+      <td>Parameter</td>
+      <td>Type</td>
+      <td>Required</td>
+      <td>Default</td>
+      <td>Description</td>
+    </tr>
+    <tr>
+      <td>columnNames</td>
+      <td>string</td>
+      <td>Yes</td>
+      <td></td>
+      <td>one or more column names, comma delimited</td>
+    </tr>
+    <tr>
+      <td>default</td>
+      <td>string | integer</td>
+      <td>No</td>
+      <td></td>
+      <td>default value for column</td>
+    </tr>
+    <tr>
+      <td>null</td>
+      <td>boolean</td>
+      <td>No</td>
+      <td></td>
+      <td>whether nulls are allowed</td>
+    </tr>
+</table>
+
+## Examples

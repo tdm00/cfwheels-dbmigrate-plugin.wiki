@@ -1,16 +1,37 @@
-# Migration :: dropForeignKey function
+# dropForeignKey()
 
 ## Usage
 Drop a foreign key constraint from the database.
 
+## Function Syntax
 ```coldfusion
 dropForeignKey(table,keyName);
 ```
 
 ## Parameters
-Parameter	Required	Default	Description
-table	Yes		table name
-keyName	Yes		name of foreign key contraint
+<table>
+  <tr>
+    <td>Parameter</td>
+    <td>Type</td>
+    <td>Required</td>
+    <td>Default</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>table</td>
+    <td>string</td>
+    <td>Yes</td>
+    <td></td>
+    <td>table name</td>
+  </tr>
+  <tr>
+    <td>keyName</td>
+    <td>boolean</td>
+    <td>Yes</td>
+    <td></td>
+    <td>name of foreign key constraint</td>
+  </tr>
+</table>
 
 ## Examples
 ```coldfusion

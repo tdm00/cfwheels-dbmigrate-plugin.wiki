@@ -1,11 +1,9 @@
 # addIndex()
 
 ## Usage
-
 Add database index on a table column.
 
 ## Function Syntax
-
 ```function
 addIndex(table,columnNames[,unique,indexName]);
 ```
