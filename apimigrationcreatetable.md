@@ -3,6 +3,8 @@
 ## Usage
 Creates a table definition object
 
+## Function Syntax
+
 ```coldfusion
 t = createTable(name[,force,id,primaryKey]);
 ```

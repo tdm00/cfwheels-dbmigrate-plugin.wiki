@@ -3,6 +3,8 @@
 ## Usage
 Removes one or more records from a table.
 
+## Function Syntax
+
 ```coldfusion
 removeRecord(table[,where]);
 ```

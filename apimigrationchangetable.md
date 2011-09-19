@@ -3,6 +3,8 @@
 ## Usage
 Creates a table definition object to apply multiple column definition changes to an existing table.
 
+## Function Syntax
+
 ```coldfusion
 t = changeTable(name);
 ```
