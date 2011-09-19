@@ -7,40 +7,46 @@ The following is the table of contents for this wiki:
 * [Installation](wiki/installation)
 * [Supported Databases](wiki/supporteddatabases)
 * [Getting Started](wiki/gettingstarted)
-* [Table of Contents](wiki/tableofcontents)
 
 ## Tutorials
-* [Tutorial](wiki/tutorial)
 * [Creating a table](wiki/tutorialcreate)
 * [Creating references between tables](wiki/tutorialreferences)
-* [Creating indexes on table columns](wiki/creatingindexesontablecolumns)
+* [Creating indexes on table columns](wiki/tutorialindexes)
 * [Modifying an existing table](wiki/tutorialmodify)
-* [Tutorial References](wiki/tutorialreferences)
 
 
 ## Functions list
 
-* Table Operations
-  * [createTable()](wiki/apimigrationcreatetable)
-  * [changeTable()](wiki/apimigrationchangetable)
-  * [renameTable()](wiki/apimigrationrenametable)
-  * [removeTable()](wiki/apimigrationdroptable)
-
-* Column Operations
-  * [createColumn()](wiki/apimigrationaddcolumn)
-  * [changeColumn()](wiki/apimigrationchangecolumn)
-  * [renameColumn()](wiki/apimigrationrenamecolumn)
-  * [removeColumn()](wiki/apimigrationremovecolumn)
-
-* Index Operations
-  * [createIndex()](wiki/apimigrationaddindex)
-  * [removeIndex()](wiki/apimigrationremoveindex)
-
-* Record Operations
-  * [addRecord()](wiki/apimigrationaddrecord)
-  * [updateRecord()](wiki/apimigrationupdaterecord)
-  * [removeRecord()](wiki/apimigrationremoverecord)
-
-* Miscellaneous Operations
-  * [announce()](wiki/apimigrationannounce)
-  * [execute()](wiki/apimigrationexecute)
+* [addColumn()](wiki/apimigrationaddcolumn)
+* [addIndex()](wiki/apimigrationaddindex)
+* [addRecord()](wiki/apimigrationaddrecord)
+* [announce()](wiki/apimigrationannounce)
+* [binary()](wiki/apitabledefinitionbinary)
+* [boolean()](wiki/apitabledefinitionboolean)
+* [changeColumn()](wiki/apimigrationchangecolumn)
+* [changeTable()](wiki/apimigrationchangetable)
+* [change()](wiki/apitabledefinitionchange)
+* [column()](wiki/apitabledefinitioncolumn)
+* [create()](wiki/apitabledefinitioncreate)
+* [createTable()](wiki/apimigrationcreatetable)
+* [date()](wiki/apitabledefinitiondate)
+* [datetime()](wiki/apitabledefinitiondatetime)
+* [decimal()](wiki/apitabledefinitiondecimal)
+* [dropForeignKey()](wiki/apimigrationdropforeignkey)
+* [dropReference()](wiki/apimigrationdropreference)
+* [dropTable()](wiki/apimigrationdroptable)
+* [execute()](wiki/apimigrationexecute)
+* [float()](wiki/apitabledefinitionfloat)
+* [integer()](wiki/apitabledefinitioninteger)
+* [references()](wiki/apitabledefinitionreferences)
+* [removeColumn()](wiki/apimigrationremovecolumn)
+* [removeIndex()](wiki/apimigrationremoveindex)
+* [removeRecord()](wiki/apimigrationremoverecord)
+* [renameColumn()](wiki/apimigrationrenamecolumn)
+* [renameTable()](wiki/apimigrationrenametable)
+* [string()](wiki/apitabledefinitionstring)
+* [text()](wiki/apitabledefinitiontext)
+* [time()](wiki/apitabledefinitiontime)
+* [timestamp()](wiki/apitabledefinitiontimestamp)
+* [timestamps()](wiki/apitabledefinitiontimestamps)
+* [updateRecord()](wiki/apimigrationupdaterecord)
