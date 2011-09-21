@@ -13,6 +13,7 @@ The following is the table of contents for this wiki:
 * [Creating references between tables](wiki/tutorialreferences)
 * [Creating indexes on table columns](wiki/tutorialindexes)
 * [Modifying an existing table](wiki/tutorialmodify)
+* [Perform migrations by calling a URL](wiki/urldatabasemigration)
 
 
 ## Functions list
