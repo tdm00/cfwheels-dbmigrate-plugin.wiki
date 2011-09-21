@@ -8,6 +8,6 @@ To perform migrations via URL you'll need to use the "password" parameter along 
 
 https://<domain-name-here>/rewrite.cfm?controller=wheels&action=wheels&view=plugins&name=dbmigrate&password=<cfwheels-reload-password-here>&migrateToVersion=99999999999999
 
-Use "migrateToVersion=99999999999999" to migrate to the latest version of your database.
-Use "migrateToVersion=0" to remove all migrations from your database
-Use "migrateToVersion=12345678912345" to migrate to that specific database version
+* Use "migrateToVersion=99999999999999" to migrate to the latest version of your database.
+* Use "migrateToVersion=0" to remove all migrations from your database
+* Use "migrateToVersion=12345678912345" to migrate to that specific database version
