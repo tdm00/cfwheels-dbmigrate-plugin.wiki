@@ -49,7 +49,7 @@ t.decimal(columnNames[,default,null,precision,scale]);
       <td>integer</td>
       <td>No</td>
       <td></td>
-      <td>scale value for decimal columns, i.e. number of digits that can be placed to the right of the decimal point (must be less than or email to precision)</td>
+      <td>scale value for decimal columns, i.e. number of digits that can be placed to the right of the decimal point (must be less than or equal to precision)</td>
     </tr>
 </table>
 
