@@ -37,3 +37,8 @@ addRecord(table[[,columnName=columnValue\]\]\);
 ```coldfusion
 addRecord(table='members',id=1,username='admin',password='#Hash("admin")#');
 ```
+
+## Limits
+There is a maximum number of addRecord statements that can be used in a single migration.  However, this limit is different depending on factors such as the application server hardware, database database server hardware, network connectivity between the two and timeout values that maybe set for all of these systems.
+The maximum tested addRecord statements in one migration to date was 2486 on a slow local development system.
+It's recommended to have no more then 2000 addRecord statements in a single migration file.
