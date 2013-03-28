@@ -1,5 +1,3 @@
-# primaryKey()
-
 ## Usage
 Adds a primary key definition to the table. this method also allows for multiple primary keys
 
