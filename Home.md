@@ -39,7 +39,7 @@ The following is the table of contents for this wiki:
 * [execute()](wiki/apimigrationexecute)
 * [float()](wiki/apitabledefinitionfloat)
 * [integer()](wiki/apitabledefinitioninteger)
-* [primaryKey()](wiki/primaryKey())
+* [primaryKey()](wiki/primaryKey)
 * [references()](wiki/apitabledefinitionreferences)
 * [removeColumn()](wiki/apimigrationremovecolumn)
 * [removeIndex()](wiki/apimigrationremoveindex)
