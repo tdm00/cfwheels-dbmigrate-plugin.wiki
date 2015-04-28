@@ -1,28 +1,24 @@
 # createTable()
 
 ## Usage
-Creates a table definition object
+Creates a view definition object
 
 ## Function Syntax
 ```coldfusion
-t = createTable(name[,force,id,primaryKey]);
+t = createView(name,);
 ```
 
 ## Parameters
 <table>
   <tr>
-    <td>Parameter</td>
-    <td>Type</td>
-    <td>Required</td>
-    <td>Default</td>
-    <td>Description</td>
+    <td>Parameters</td>
   </tr>
   <tr>
     <td>name</td>
     <td>string</td>
-    <td>Yes</td>
-    <td></td>
-    <td>table name, in pluralized form</td>
+    <td>yes</td>
+    <td>&nbsp;</td>
+    <td>The name of the view you wish to create</td>
   </tr>
   <tr>
     <td>force</td>
@@ -30,20 +26,6 @@ t = createTable(name[,force,id,primaryKey]);
     <td>No</td>
     <td>False</td>
     <td> whether or not to drop table of same name before creating new one</td>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>boolean</td>
-    <td>No</td>
-    <td>True</td>
-    <td>if false, defines a table with no primary key</td>
-  </tr>
-  <tr>
-    <td>primaryKey</td>
-    <td>string</td>
-    <td>No</td>
-    <td>id</td>
-    <td>overrides default primary key name</td>
   </tr>
 </table>
 
