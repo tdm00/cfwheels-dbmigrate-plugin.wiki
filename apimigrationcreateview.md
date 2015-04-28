@@ -5,13 +5,17 @@ Creates a view definition object
 
 ## Function Syntax
 ```coldfusion
-t = createView(name,);
+v = createView(name,);
 ```
 
 ## Parameters
 <table>
   <tr>
     <td>Parameters</td>
+    <td>Type</td>
+    <td>Required</td>
+    <td>Default</td>
+    <td>Description</td>
   </tr>
   <tr>
     <td>name</td>
