@@ -1,4 +1,4 @@
-# createTable()
+# createView()
 
 ## Usage
 Creates a view definition object
@@ -20,31 +20,13 @@ t = createView(name,);
     <td>&nbsp;</td>
     <td>The name of the view you wish to create</td>
   </tr>
-  <tr>
-    <td>force</td>
-    <td>boolean</td>
-    <td>No</td>
-    <td>False</td>
-    <td> whether or not to drop table of same name before creating new one</td>
-  </tr>
 </table>
 
 
 ## Notes
-Note that the table will not be created in the database until you call the [create](apitabledefinitioncreate) function on the table definition object.
+Note that the view will not be created in the database until you call the [create](apitabledefinitioncreate) function on the view definition object.
 
 ## Examples
 ```coldfusion
-// basic create table
-t = createTable('members');
-
-// force table to be dropped, if exists, before creating
-t = createTable(name='members',force=true);
-
-// create table with no primary key
-// (e.g. can be used for hasMany relationship joining tables)
-t = createTable(name='membermailinglists',id=false);
-
-// create a table with a different primary key name
-t = createTable(name='members',primaryKey='memberId');
-```
+// basic create ciew
+t = createView('vUsers');
