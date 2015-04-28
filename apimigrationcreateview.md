@@ -33,4 +33,6 @@ Note that the view will not be created in the database until you call the [creat
 ## Examples
 ```coldfusion
 // basic create ciew
-t = createView('vUsers');
+v = createView('vUsers');
+v.selectStatement("SELECT userid, (FirstName + ' ' + LastName) as fullName FROM users");
+v.create();
